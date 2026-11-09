@@ -1,0 +1,12 @@
+# Local database configuration
+config.php
+.env
+
+# Backup files
+*.sql
+*.zip
+*.bak
+
+# Temporary files
+*.tmp
+*.log
